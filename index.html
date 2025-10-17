@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login & File Upload</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="login-container" id="loginContainer">
+  <h2>Login</h2>
+  <form id="loginForm">
+    <input type="text" id="username" placeholder="Username" required>
+
+    <div class="password-container">
+      <input type="password" id="password" placeholder="Password" required>
+      <span class="toggle-password">&#128065;</span>
+    </div>
+
+    <button type="submit">Login</button>
+  </form>
+  <p id="message"></p>
+</div>
+
+<!-- File upload container hidden by default -->
+<div class="login-container" id="uploadContainer" style="display:none;">
+  <h2>Upload File</h2>
+  <form id="uploadForm">
+    <input type="file" id="fileInput" required>
+    <button type="submit">Upload</button>
+  </form>
+  <p id="uploadMessage"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
